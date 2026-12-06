@@ -1,15 +1,30 @@
-# Between the Lines — Linguocultural Teaching Booklet
+# Culture in the Margins
 
-A self-contained, responsive digital booklet for the Midterm Assessment II project. Open `index.html` in a browser. Use the on-screen arrows, keyboard arrow keys, contents buttons, or **Print / PDF** to navigate and export it.
+An original, responsive digital linguocultural teaching booklet for **MIDTERM ASSESSMENT II**.
 
-## Resource profile
-- **Audience:** Kazakhstani learners aged 16–18
-- **Level:** B1+ to B2
-- **Format:** Interactive 3D-inspired digital booklet (single HTML file; no external libraries)
-- **Focus:** British English, interpreted through evidence-based comparison with Kazakh/Russian examples
-- **Modules:** Privacy and the linguistic worldview; afternoon tea and cultural meaning; place-names, precedent names and holidays; colour idioms; spoken pragmatics; written genres and academic caution
+## Open it
+Open `index.html` in a browser. The resource is entirely self-contained and does not require an account or build process.
 
-Each module includes objectives, linguistic/cultural input, analysis, comparison, two original activities, assessment/reflection, teacher notes or sample answers, and a labelled adapted or teacher-created text with source notes. Activities use inquiry, comparison, role-play, genre transformation and reflection rather than relying on drills.
+## Target audience
+- Learners aged 16–18
+- English level B1+–B2
+- English language lesson, presentation or interactive workshop
 
-## Important source note
-The booklet labels paraphrases and original classroom examples transparently; they are not represented as verbatim extracts. Before classroom use, open the linked source pages, verify the current source wording and access, and follow copyright and image-use requirements. Local comparisons are prompts for inquiry, not claims about every member of a culture.
+## Contents
+1. **LIFE:** linguistic worldview and concept-field analysis
+2. **Reusable bag:** realia, connotation and logoepisteme
+3. **Newcastle:** toponyms, precedent names and place-based memory
+4. **Blue:** colour code and colour-related idioms
+5. **Borrowed laptop:** pragmatics, implicature and repair
+6. **Library complaint:** genre shift, hedging and academic politeness
+
+## Interaction
+- Arrow keys or on-screen arrows
+- Contents shortcuts
+- Selectable suitcase cards
+- Evidence quiz cards
+- Print / Save as PDF
+- Mobile one-page spread view
+
+## Authentic materials
+The booklet identifies original source organisations and adapts or replaces extracts clearly. It does not present paraphrases or teacher-created dialogue as direct quotations. Source links should be checked before classroom use.
